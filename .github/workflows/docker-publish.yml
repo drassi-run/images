@@ -24,11 +24,11 @@ jobs:
             tag: "26.04"
             title: Ubuntu 26.04 Actions runner images
             description: Ubuntu 26.04 docker image used for (GitHub) Actions runner
-          - image: plugins/node
+          - image: runtimes/node
             tag: "24"
             title: Node.js 24 runtime
             description: Node.js 24 runtime for (GitHub) Actions runner
-          - image: plugins/python
+          - image: runtimes/python
             tag: "3.12"
             title: Python 3.12 runtime
             description: Python 3.12 runtime for (GitHub) Actions runner
