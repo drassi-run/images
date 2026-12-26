@@ -1,12 +1,12 @@
 # syntax=docker/dockerfile:1
-ARG UV_VERSION=0.12
+ARG UV_VERSION=0.14
 
 FROM astral/uv:$UV_VERSION-debian-slim AS builder
 WORKDIR /build
 SHELL ["/bin/bash", "-c"]
 
 # https://github.com/astral-sh/python-build-standalone
-ARG PYTHON_VERSION=3.12
+ARG PYTHON_VERSION=3.15
 # > uv python dir
 ENV UV_PYTHON_INSTALL_DIR=/build
 RUN uv python install "$PYTHON_VERSION"
