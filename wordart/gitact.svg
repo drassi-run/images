@@ -1,0 +1,262 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="900" height="220" viewBox="0 0 900 220" role="img" aria-labelledby="title description">
+  <title id="title">GitAct - GitHub Actions for everyone, everywhere</title>
+  <desc id="description">GitAct aims to let you run GitHub Actions workflows locally, on self-hosted runners, and across Git hosting platforms.</desc>
+  <style>
+    /* Bold subset of fonts/MonaSansVF[opsz,wght].woff2. The font carries its SIL OFL license. */
+    @font-face {
+      font-family: "Mona Sans VF";
+      font-weight: 700;
+      src: url("data:font/woff2;base64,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") format("woff2");
+    }
+    text {
+      font: 700 122px "Mona Sans VF", Arial, sans-serif;
+      font-variation-settings: "opsz" 72;
+    }
+    #platforms text {
+      font-size: 36px;
+      font-variation-settings: "opsz" 20;
+    }
+
+    :root {
+      color: #1b1f23;
+      fill: currentColor;
+      --red: #cf222e;
+      --line: #ff424d;
+      --water: #54aeff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        color: #fff;
+        --red: #ff7b72;
+        --line: #ff454f;
+        --water: #79c0ff;
+      }
+    }
+
+    /* Keep the finished artwork visible when motion is reduced. */
+    @media (prefers-reduced-motion: reduce) {
+      #extras, #ions { display: none; }
+      #actions, #platforms, #platforms > g {
+        transform: none !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+      }
+    }
+  </style>
+
+  <!-- Draw the pen stroke along its curves and reveal the red letters at the same pace. -->
+  <set href="#ions" attributeName="opacity" to="1" end="join.begin"/>
+  <animateTransform href="#actions" attributeName="transform" type="translate"
+                    values="255.52 0" end="join.begin"/>
+  <animate id="strike" href="#scribble" attributeName="stroke-dashoffset" values="101;0"
+           begin="1.2s;restore.end+1.2s" dur=".8s" fill="freeze"
+           calcMode="spline" keyTimes="0;1" keySplines=".45 .1 .35 1"/>
+  <animateTransform href="#hubInk" attributeName="gradientTransform" type="translate"
+                    values="0 0;240 0" begin="strike.begin" dur=".8s" fill="freeze"
+                    calcMode="spline" keyTimes="0;1" keySplines=".45 .1 .35 1"/>
+
+  <!-- The invisible pivot is on the stem of b, (58, -37) from the centre. -->
+  <animateTransform id="swing" href="#board" attributeName="transform" type="rotate"
+                    begin="strike.end+1s" dur="1.64s" calcMode="spline"
+                    values="0 58 -37;-83 58 -37;-39 58 -37;-72 58 -37;-48 58 -37"
+                    keyTimes="0;.28;.55;.81;1"
+                    keySplines=".4 0 .62 1;.36 0 .63 1;.36 0 .63 1;.36 0 .69 .63"/>
+
+  <!-- The arc starts at the centre's position at release. The second segment
+       starts at the waterline, where the sign decelerates. -->
+  <animateMotion id="sink" href="#hub" begin="swing.end" dur=".46s"
+                 path="M46.69 30.86 Q33.345 30.86 20 165 L12 250"
+                 calcMode="spline" keyTimes="0;.522;1" keyPoints="0;.619;1"
+                 keySplines=".333 .05 .667 .338;.2 .58 .5 1"/>
+  <animateTransform href="#board" attributeName="transform" type="rotate"
+                    begin="sink.begin" dur=".46s" values="-48;-27;-12"
+                    calcMode="spline" keyTimes="0;.522;1" keySplines="0 0 1 1;.33 .43 .68 1"/>
+  <set href="#hub" attributeName="opacity" to="1" begin="0s;restore.end" end="sink.end"/>
+
+  <!-- Let Hub drop clear, then slide and fade in one continuous motion. -->
+  <animateTransform id="join" href="#actions" attributeName="transform" type="translate"
+                    begin="sink.begin+.18s" dur="1.1s" values="255.52 0;0 0" fill="freeze"
+                    calcMode="spline" keyTimes="0;1" keySplines=".5 0 .35 1"/>
+  <animate href="#ions" attributeName="opacity" begin="join.begin" dur="1.1s" values="1;0"
+           calcMode="spline" keyTimes="0;1" keySplines=".5 0 .35 1" fill="freeze"/>
+
+  <!-- First contact is at the lower left corner. The other side hits later. -->
+  <animate id="impact" href="#ripples" attributeName="opacity" begin="sink.begin+.115s"
+           dur="1.75s" values="0;1;.8;.45;0" keyTimes="0;.04;.35;.67;1"/>
+  <animateTransform href="#ripples" attributeName="transform" type="scale"
+                    begin="impact.begin" dur="1.75s" values=".33 1;1 1;1.45 .35"
+                    keyTimes="0;.32;1" calcMode="spline" keySplines=".25 .5 .5 1;.33 .5 .66 .9"/>
+  <animateTransform id="leftSplash" href="#leftFan" attributeName="transform" type="scale"
+                    begin="impact.begin" dur=".56s" values=".1 0;.62 .93;1.02 .52;1.22 0"
+                    keyTimes="0;.32;.74;1" calcMode="spline" keySplines=".18 .5 .4 1;.4 0 .7 .45;.3 .25 .65 1"/>
+  <animateTransform id="rightSplash" href="#rightFan" attributeName="transform" type="scale"
+                    begin="impact.begin+.12s" dur=".55s" values=".1 0;.7 1.1;1.05 .54;1.25 0"
+                    keyTimes="0;.33;.75;1" calcMode="spline" keySplines=".18 .5 .4 1;.4 0 .7 .45;.3 .25 .65 1"/>
+  <animateTransform href="#crown" attributeName="transform" type="scale"
+                    begin="impact.begin+.06s" dur=".56s" values=".25 0;.74 .9;1 .78;1.2 0"/>
+
+  <!-- GitLab surfaces at x=330, the centre of the impact. -->
+  <set href="#gitlab" attributeName="visibility" to="hidden" begin="0s;exit.end" end="gitlabIn.begin"/>
+  <animateTransform id="gitlabIn" href="#gitlab" attributeName="transform" type="translate"
+                    begin="sink.end+.24s" dur=".8s" values="0 90;0 -3;0 0"
+                    calcMode="spline" keyTimes="0;.68;1" keySplines=".22 .62 .5 1;.35 0 .6 1"/>
+  <set href="#github" attributeName="visibility" to="hidden" begin="0s;exit.end" end="githubIn.begin"/>
+  <animateTransform id="githubIn" href="#github" attributeName="transform" type="translate"
+                    begin="gitlabIn.end+.05s" dur=".8s" values="0 90;0 -3;0 0"
+                    calcMode="spline" keyTimes="0;.68;1" keySplines=".22 .62 .5 1;.35 0 .6 1"/>
+  <set href="#gitea" attributeName="visibility" to="hidden" begin="0s;exit.end" end="giteaIn.begin"/>
+  <animateTransform id="giteaIn" href="#gitea" attributeName="transform" type="translate"
+                    begin="githubIn.begin+.28s" dur=".8s" values="0 90;0 -3;0 0"
+                    calcMode="spline" keyTimes="0;.68;1" keySplines=".22 .62 .5 1;.35 0 .6 1"/>
+  <set href="#bitbucket" attributeName="visibility" to="hidden" begin="0s;exit.end" end="bitbucketIn.begin"/>
+  <animateTransform id="bitbucketIn" href="#bitbucket" attributeName="transform" type="translate"
+                    begin="giteaIn.begin+.44s" dur=".8s" values="0 90;0 -3;0 0"
+                    calcMode="spline" keyTimes="0;.68;1" keySplines=".22 .62 .5 1;.35 0 .6 1"/>
+
+  <!-- The delay after Bitbucket sets the final hold. Restoring the title starts the next cycle. -->
+  <animate id="exit" href="#platforms" attributeName="opacity" values="1;0" begin="bitbucketIn.end+4.4s" dur=".5s"/>
+  <animateTransform href="#platforms" attributeName="transform" type="translate"
+                    begin="exit.begin" dur=".5s" values="0 0;0 16"/>
+  <animateTransform href="#actions" attributeName="transform" type="translate"
+                    begin="exit.begin" dur=".65s" values="0 0;255.52 0" fill="freeze"
+                    calcMode="spline" keyTimes="0;1" keySplines=".25 .1 .25 1"/>
+  <set href="#scribble" attributeName="stroke-dashoffset" to="101" begin="exit.begin"/>
+  <animateTransform href="#hubInk" attributeName="gradientTransform" type="translate"
+                    values="0 0" begin="exit.begin" end="strike.begin"/>
+  <animate id="restore" href="#hub" attributeName="opacity" values="0;1" begin="exit.end" dur=".4s"/>
+  <animateTransform href="#hub" attributeName="transform" type="translate"
+                    begin="restore.begin" dur=".4s" values="0 24;0 0" additive="sum"/>
+  <animate href="#ions" attributeName="opacity" values="0;1" begin="restore.begin" dur=".4s" fill="freeze"/>
+
+  <defs>
+    <!-- A sharp color boundary lets the stroke recolor Hub in a single text layer. -->
+    <linearGradient id="hubInk" gradientUnits="userSpaceOnUse" x1="-120" x2="120">
+      <stop offset=".5" stop-color="var(--red)"/>
+      <stop offset=".5" stop-color="currentColor"/>
+    </linearGradient>
+    <clipPath id="surface">
+      <path d="M0-40H900V234H490q-16 5-32 0t-32 0 -32 0 -32 0 -32 0 -32 0 -32 0 -32 0 -32 0 -32 0H0Z"/>
+    </clipPath>
+    <clipPath id="air">
+      <rect x="-300" y="-162" width="600" height="150"/>
+    </clipPath>
+    <linearGradient id="spray" x2="0" y2="1">
+      <stop stop-color="#84e1ff"/>
+      <stop offset=".55" stop-color="var(--water)"/>
+      <stop offset="1" stop-color="#218bff"/>
+    </linearGradient>
+    <g id="fan">
+      <path fill="url(#spray)" d="M-23 0C11-5-6-31 12-49Q18-53 17-45
+        C14-7 35-49 58-62Q81-75 66-57C42-20 60-21 88-35
+        Q107-43 99-33C67-4 105-10 124-16Q139-19 127-11Q113-3 146 0Z"/>
+      <path fill="none" stroke="#caf3ff" stroke-width="3.5" stroke-linecap="round"
+            d="M32-19Q41-39 55-48M70-13L82-20"/>
+    </g>
+    <g id="dropletPair">
+      <ellipse rx="6.5" ry="3.6"/>
+      <circle cx="-14" cy="5" r="3"/>
+    </g>
+  </defs>
+
+  <g transform="translate(0 27.5) scale(.75)">
+    <!-- Static artwork is the finished banner, including in non-SMIL renderers. -->
+    <g transform="translate(22 112)">
+      <text textLength="164" lengthAdjust="spacingAndGlyphs">Git</text>
+      <g id="actions">
+        <text x="171.32" textLength="196" lengthAdjust="spacingAndGlyphs">Act</text>
+        <text id="ions" x="369.48" textLength="229" lengthAdjust="spacingAndGlyphs" opacity="0">ions</text>
+      </g>
+    </g>
+
+    <g id="extras">
+      <g clip-path="url(#surface)">
+        <g id="hub" opacity="0" transform="translate(310 69)">
+          <g id="board">
+            <g transform="translate(-119.4 43)">
+              <text fill="url(#hubInk)" textLength="236" lengthAdjust="spacingAndGlyphs">Hub</text>
+              <path id="scribble" fill="none" stroke="var(--line)" stroke-width="6" stroke-linecap="round"
+                    pathLength="100" stroke-dasharray="100 110" stroke-dashoffset="101"
+                    d="M2-31 C17-39 37-58 44-54 S34-20 45-23
+                       C61-28 89-61 96-56 S85-17 98-21
+                       C115-26 142-57 150-53 S139-19 151-23
+                       C168-29 190-58 198-54 S189-22 200-25
+                       Q215-29 239-48"/>
+            </g>
+          </g>
+        </g>
+      </g>
+
+      <g transform="translate(330 234)">
+        <path id="ripples" opacity="0" fill="none" stroke="var(--water)" stroke-width="2.2" stroke-linecap="round"
+              d="M-160 0q16-5 32 0t32 0 32 0 32 0 32 0 32 0 32 0 32 0 32 0 32 0
+                 M-122 7h33m11 0h13M47 7h22m11 0h29M-43 12h59m10 0h11"/>
+        <g transform="translate(-48 0) scale(-1 1)">
+          <use id="leftFan" href="#fan" transform="scale(0)"/>
+        </g>
+        <g transform="translate(32 0)">
+          <use id="rightFan" href="#fan" transform="scale(0)"/>
+        </g>
+        <path id="crown" transform="scale(0)" fill="url(#spray)"
+              d="M-96 0Q-61-2-81-29Q-85-37-76-32C-25 7-64-65-45-48
+                 Q-10-6 1-27C26-65 0-7 27-25C50-44 60-68 52-36Q42-4 79-21Q70-4 105 0Z"/>
+        <!-- Each large drop carries a smaller trailing bead. -->
+        <g clip-path="url(#air)" transform="translate(0 12)" fill="var(--water)">
+          <use href="#dropletPair">
+            <animateMotion begin="leftSplash.begin+.04s" dur=".55s" rotate="auto" path="M-60 0Q-141-186-213 1"/>
+          </use>
+          <circle r="3">
+            <animateMotion begin="leftSplash.begin+.065s" dur=".64s" path="M-53 0Q-126-226-182 2"/>
+          </circle>
+          <use href="#dropletPair">
+            <animateMotion begin="leftSplash.begin+.095s" dur=".52s" rotate="auto" path="M-45 0Q-84-179-111 0"/>
+          </use>
+          <circle r="3">
+            <animateMotion begin="leftSplash.begin+.14s" dur=".44s" path="M-82 0Q-171-108-236 0"/>
+          </circle>
+          <use href="#dropletPair">
+            <animateMotion begin="rightSplash.begin+.02s" dur=".59s" rotate="auto" path="M41 0Q117-215 196 0"/>
+          </use>
+          <circle r="3">
+            <animateMotion begin="rightSplash.begin+.05s" dur=".64s" path="M50 0Q150-227 230 0"/>
+          </circle>
+          <use href="#dropletPair">
+            <animateMotion begin="rightSplash.begin+.09s" dur=".45s" rotate="auto" path="M64 0Q150-126 221 0"/>
+          </use>
+        </g>
+      </g>
+    </g>
+
+    <g clip-path="url(#surface)">
+      <g transform="translate(0 160)">
+        <!-- Each icon keeps its source viewBox and artwork. -->
+        <g id="platforms">
+          <g id="github">
+            <svg x="26" width="46" height="46" viewBox="0 0 512 512">
+              <path d="M256 6.3C114.6 6.3 0 120.9 0 262.3c0 113.3 73.3 209 175 242.9 12.8 2.2 17.6-5.4 17.6-12.2 0-6.1-.3-26.2-.3-47.7-64.3 11.8-81-15.7-86.1-30.1-2.9-7.4-15.4-30.1-26.2-36.2-9-4.8-21.8-16.6-.3-17 20.2-.3 34.6 18.6 39.4 26.2 23 38.7 59.8 27.8 74.6 21.1 2.2-16.6 9-27.8 16.3-34.2-57-6.4-116.5-28.5-116.5-126.4 0-27.8 9.9-50.9 26.2-68.8-2.6-6.4-11.5-32.6 2.6-67.8 0 0 21.4-6.7 70.4 26.2 20.5-5.8 42.2-8.6 64-8.6s43.5 2.9 64 8.6c49-33.3 70.4-26.2 70.4-26.2 14.1 35.2 5.1 61.4 2.6 67.8 16.3 17.9 26.2 40.6 26.2 68.8 0 98.2-59.8 120-116.8 126.4 9.3 8 17.3 23.4 17.3 47.4 0 34.2-.3 61.8-.3 70.4 0 6.7 4.8 14.7 17.6 12.2C438.7 471.3 512 375.3 512 262.3c0-141.4-114.6-256-256-256" style="fill-rule:evenodd;clip-rule:evenodd"/>
+            </svg>
+            <text x="81" y="36" textLength="123" lengthAdjust="spacingAndGlyphs">GitHub</text>
+          </g>
+          <g id="gitlab">
+            <svg x="244" width="47" height="46" viewBox="93.97 97.52 192.05 184.99">
+              <defs><style>.cls-2{fill:#fc6d26}</style></defs><g id="LOGO"><path d="m282.83 170.73-.27-.69-26.14-68.22a6.8 6.8 0 0 0-2.69-3.24 7 7 0 0 0-8 .43 7 7 0 0 0-2.32 3.52l-17.65 54h-71.47l-17.65-54a6.86 6.86 0 0 0-2.32-3.53 7 7 0 0 0-8-.43 6.87 6.87 0 0 0-2.69 3.24L97.44 170l-.26.69a48.54 48.54 0 0 0 16.1 56.1l.09.07.24.17 39.82 29.82 19.7 14.91 12 9.06a8.07 8.07 0 0 0 9.76 0l12-9.06 19.7-14.91 40.06-30 .1-.08a48.56 48.56 0 0 0 16.08-56.04" style="fill:#e24329"/><path d="m282.83 170.73-.27-.69a88.3 88.3 0 0 0-35.15 15.8L190 229.25c19.55 14.79 36.57 27.64 36.57 27.64l40.06-30 .1-.08a48.56 48.56 0 0 0 16.1-56.08" class="cls-2"/><path d="m153.43 256.89 19.7 14.91 12 9.06a8.07 8.07 0 0 0 9.76 0l12-9.06 19.7-14.91S209.55 244 190 229.25c-19.55 14.75-36.57 27.64-36.57 27.64" style="fill:#fca326"/><path d="M132.58 185.84A88.2 88.2 0 0 0 97.44 170l-.26.69a48.54 48.54 0 0 0 16.1 56.1l.09.07.24.17 39.82 29.82L190 229.21Z" class="cls-2"/></g>
+            </svg>
+            <text x="300" y="36" textLength="116" lengthAdjust="spacingAndGlyphs">GitLab</text>
+          </g>
+          <g id="gitea">
+            <svg x="455" width="54" height="46" viewBox="-0.05 98.32 512.15 315.48">
+              <style>.st1{fill:#609926}</style><path id="teabag" d="m317.8 376-103.4-49.7c-10.2-4.9-14.6-17.3-9.6-27.5l49.7-103.4c4.9-10.2 17.3-14.6 27.5-9.6 14 6.8 22.1 10.6 22.1 10.6l-.1-88.9 13.6-.1.1 95.4s46.8 19.7 67.7 32.7c3 1.9 8.3 5.5 10.5 11.7 1.7 5 1.6 10.7-.8 15.7l-49.7 103.4c-5 10.3-17.4 14.7-27.6 9.7" style="fill:#fff"/><path d="M502.6 103.7c-3.3-3.3-7.8-3.3-7.8-3.3s-95.5 5.4-144.9 6.5c-10.8.2-21.6.5-32.3.6V203c-4.5-2.1-9-4.3-13.5-6.4 0-29.6-.1-88.9-.1-88.9-23.6.3-72.7-1.8-72.7-1.8s-115.2-5.8-127.7-6.9c-8-.5-18.3-1.7-31.8 1.2-7.1 1.5-27.3 6-43.8 21.9C-8.7 154.8.7 206.7 1.9 214.5c1.4 9.5 5.6 36 25.8 59 37.3 45.7 117.6 44.6 117.6 44.6s9.9 23.5 24.9 45.2c20.4 27 41.3 48 61.7 50.5 51.3 0 153.9-.1 153.9-.1s9.8.1 23-8.4c11.4-6.9 21.6-19.1 21.6-19.1s10.5-11.2 25.2-36.9c4.5-7.9 8.2-15.6 11.5-22.8 0 0 45-95.4 45-188.2-1-28-7.9-33-9.5-34.6M97.7 269.9c-21.1-6.9-30.1-15.2-30.1-15.2S52 243.8 44.2 222.3c-13.4-36-1.1-58-1.1-58s6.8-18.3 31.4-24.4c11.2-3 25.2-2.5 25.2-2.5s5.8 48.4 12.8 76.7c5.9 23.8 20.2 63.3 20.2 63.3s-21.3-2.6-35-7.5m244.6 87.6s-5 11.8-16 12.5c-4.7.3-8.4-1-8.4-1s-.2-.1-4.3-1.7l-92-44.8s-8.9-4.6-10.4-12.7c-1.8-6.6 2.2-14.7 2.2-14.7l44.2-91.1s3.9-7.9 9.9-10.6c.5-.2 1.9-.8 3.7-1.2 6.6-1.7 14.7 2.3 14.7 2.3l90.2 43.7s10.3 4.6 12.5 13.2c1.5 6-.4 11.4-1.5 14-5.2 12.6-44.8 92.1-44.8 92.1" class="st1"/><path d="M261.6 291.2c-6.7.1-12.5 4.7-14.1 11.2-1.5 6.5 1.6 13.3 7.4 16.3 6.3 3.3 14.3 1.5 18.5-4.4 4.2-5.8 3.5-13.8-1.5-18.8l19.5-40c1.2.1 3 .2 5-.4 3.3-.7 5.8-2.9 5.8-2.9 3.4 1.5 7 3.1 10.8 5 3.9 2 7.6 4 10.9 5.9.7.4 1.5.9 2.3 1.5 1.3 1.1 2.8 2.5 3.8 4.5 1.5 4.5-1.5 12.1-1.5 12.1-1.9 6.2-15 33.1-15 33.1-6.6-.2-12.5 4.1-14.4 10.2-2.1 6.6.9 14.1 7.2 17.3 6.4 3.3 14.2 1.4 18.3-4.3 4.1-5.5 3.7-13.3-.9-18.4l4.6-9.2c4.1-8.5 11-24.8 11-24.8.7-1.4 4.6-8.4 2.2-17.3-2-9.3-10.3-13.6-10.3-13.6-9.9-6.4-23.8-12.4-23.8-12.4s0-3.3-.9-5.8-2.3-4.2-3.2-5.1c3.8-7.9 7.7-15.7 11.5-23.6-3.3-1.6-6.6-3.3-9.9-5-3.9 8-7.9 16-11.8 24-5.5-.1-10.5 2.9-13.1 7.7-2.8 5.1-2.2 11.5 1.5 16.1-6.6 13.8-13.3 27.5-19.9 41.1" class="st1"/>
+            </svg>
+            <text x="518" y="36" textLength="94" lengthAdjust="spacingAndGlyphs">Gitea</text>
+          </g>
+          <g id="bitbucket">
+            <svg x="651" width="49" height="46" viewBox="0 25.8 511.9 460.3">
+              <path d="M202.5 330.9h106.9l25.8-150.6H174.1z" style="fill:none"/><path d="M16.6 25.8C7.6 25.7.1 32.9 0 42c0 1 .1 1.9.2 2.8l69.6 422.7c1.8 10.7 11 18.5 21.8 18.6h334.1c8.1.1 15.1-5.8 16.4-13.8l69.6-427.5c1.4-8.9-4.6-17.4-13.6-18.8-.9-.2-1.9-.2-2.8-.2zm293.2 305.5H203.2l-28.9-150.8h161.3z" style="fill:#2684ff"/><linearGradient id="a" x1="-703.576" x2="-703.703" y1="796.173" y2="796.039" gradientTransform="matrix(1996.6343 0 0 -1480.3047 1405309.125 1178801.625)" gradientUnits="userSpaceOnUse"><stop offset=".18" style="stop-color:#0052cc"/><stop offset="1" style="stop-color:#2684ff"/></linearGradient><path d="M489.2 180.3H335.4L309.6 331H203L77.2 480.3c4 3.4 9.1 5.4 14.3 5.4h333.9c8.1.1 15.1-5.8 16.4-13.8z" style="fill:url(#a)"/>
+            </svg>
+            <text x="710" y="36" textLength="165" lengthAdjust="spacingAndGlyphs">Bitbucket</text>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
