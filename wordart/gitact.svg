@@ -117,7 +117,7 @@
   <!-- The delay after Bitbucket sets the final hold. Restoring the title starts the next cycle. -->
   <animate id="exit" href="#platforms" attributeName="opacity" values="1;0" begin="bitbucketIn.end+4.4s" dur=".5s"/>
   <animateTransform href="#platforms" attributeName="transform" type="translate"
-                    begin="exit.begin" dur=".5s" values="0 0;0 16"/>
+                    begin="exit.begin" dur="1.5s" values="0 0;0 16;0 0;0 0" fill="freeze"/>
   <animateTransform href="#actions" attributeName="transform" type="translate"
                     begin="exit.begin" dur=".65s" values="0 0;255.52 0" fill="freeze"
                     calcMode="spline" keyTimes="0;1" keySplines=".25 .1 .25 1"/>
