@@ -52,9 +52,9 @@
   <animate id="strike" href="#scribble" attributeName="stroke-dashoffset" values="101;0"
            begin="1.2s;restore.end+1.2s" dur=".8s" fill="freeze"
            calcMode="spline" keyTimes="0;1" keySplines=".45 .1 .35 1"/>
-  <animateTransform href="#hubInk" attributeName="gradientTransform" type="translate"
-                    values="0 0;240 0" begin="strike.begin" dur=".8s" fill="freeze"
-                    calcMode="spline" keyTimes="0;1" keySplines=".45 .1 .35 1"/>
+  <animate href="#inkRed" attributeName="offset" values=".25;.75"
+           begin="strike.begin" dur=".8s" fill="freeze"
+           calcMode="spline" keyTimes="0;1" keySplines=".45 .1 .35 1"/>
 
   <!-- The invisible pivot is on the stem of b, (58, -37) from the centre. -->
   <animateTransform id="swing" href="#board" attributeName="transform" type="rotate"
@@ -122,18 +122,19 @@
                     begin="exit.begin" dur=".65s" values="0 0;255.52 0" fill="freeze"
                     calcMode="spline" keyTimes="0;1" keySplines=".25 .1 .25 1"/>
   <set href="#scribble" attributeName="stroke-dashoffset" to="101" begin="exit.begin"/>
-  <animateTransform href="#hubInk" attributeName="gradientTransform" type="translate"
-                    values="0 0" begin="exit.begin" end="strike.begin"/>
+  <set href="#inkRed" attributeName="offset" to=".25" begin="exit.begin" end="strike.begin"/>
+  <animateTransform href="#board" attributeName="transform" type="rotate"
+                    values="0" begin="exit.begin" end="swing.begin"/>
   <animate id="restore" href="#hub" attributeName="opacity" values="0;1" begin="exit.end" dur=".4s"/>
   <animateTransform href="#hub" attributeName="transform" type="translate"
                     begin="restore.begin" dur=".4s" values="0 24;0 0" additive="sum"/>
   <animate href="#ions" attributeName="opacity" values="0;1" begin="restore.begin" dur=".4s" fill="freeze"/>
 
   <defs>
-    <!-- A sharp color boundary lets the stroke recolor Hub in a single text layer. -->
-    <linearGradient id="hubInk" gradientUnits="userSpaceOnUse" x1="-120" x2="120">
-      <stop offset=".5" stop-color="var(--red)"/>
-      <stop offset=".5" stop-color="currentColor"/>
+    <!-- SVG clamps the second stop to the first, keeping the moving edge sharp. -->
+    <linearGradient id="hubInk" gradientUnits="userSpaceOnUse" x1="-120" x2="360">
+      <stop id="inkRed" offset=".25" stop-color="var(--red)"/>
+      <stop offset="0" stop-color="currentColor"/>
     </linearGradient>
     <clipPath id="surface">
       <path d="M0-40H900V234H490q-16 5-32 0t-32 0 -32 0 -32 0 -32 0 -32 0 -32 0 -32 0 -32 0 -32 0H0Z"/>
