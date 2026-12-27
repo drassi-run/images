@@ -45,16 +45,15 @@
     }
   </style>
 
-  <!-- Draw the pen stroke along its curves and reveal the red letters at the same pace. -->
-  <set href="#ions" attributeName="opacity" to="1" end="join.begin"/>
+  <set href="#ions" attributeName="opacity" to="1" begin="0s;restore.end" end="join.begin"/>
   <animateTransform href="#actions" attributeName="transform" type="translate"
-                    values="255.52 0" end="join.begin"/>
+                    values="255.52 0" begin="0s;restore.end" end="join.begin"/>
+
+  <!-- Keep both red elements hidden while the title returns, independent of the clip. -->
+  <set href="#ink" attributeName="visibility" to="visible" begin="strike.begin" end="sink.end"/>
   <animate id="strike" href="#scribble" attributeName="stroke-dashoffset" values="101;0"
            begin="1.2s;restore.end+1.2s" dur=".8s" fill="freeze"
            calcMode="spline" keyTimes="0;1" keySplines=".45 .1 .35 1"/>
-  <animateTransform href="#hubInk" attributeName="gradientTransform" type="translate"
-                    values="0 0;240 0" begin="strike.begin" dur=".8s" fill="freeze"
-                    calcMode="spline" keyTimes="0;1" keySplines=".45 .1 .35 1"/>
 
   <!-- The invisible pivot is on the stem of b, (58, -37) from the centre. -->
   <animateTransform id="swing" href="#board" attributeName="transform" type="rotate"
@@ -117,24 +116,25 @@
   <!-- The delay after Bitbucket sets the final hold. Restoring the title starts the next cycle. -->
   <animate id="exit" href="#platforms" attributeName="opacity" values="1;0" begin="bitbucketIn.end+4.4s" dur=".5s"/>
   <animateTransform href="#platforms" attributeName="transform" type="translate"
-                    begin="exit.begin" dur=".5s" values="0 0;0 16"/>
+                    begin="exit.begin" dur="1.5s" values="0 0;0 16;0 0;0 0" fill="freeze"/>
   <animateTransform href="#actions" attributeName="transform" type="translate"
                     begin="exit.begin" dur=".65s" values="0 0;255.52 0" fill="freeze"
                     calcMode="spline" keyTimes="0;1" keySplines=".25 .1 .25 1"/>
-  <set href="#scribble" attributeName="stroke-dashoffset" to="101" begin="exit.begin"/>
-  <animateTransform href="#hubInk" attributeName="gradientTransform" type="translate"
-                    values="0 0" begin="exit.begin" end="strike.begin"/>
+  <animateTransform href="#board" attributeName="transform" type="rotate"
+                    values="0" begin="exit.begin" end="swing.begin"/>
   <animate id="restore" href="#hub" attributeName="opacity" values="0;1" begin="exit.end" dur=".4s"/>
+  <!-- Hold the baseline for .1s so WebKit samples the final position. -->
   <animateTransform href="#hub" attributeName="transform" type="translate"
-                    begin="restore.begin" dur=".4s" values="0 24;0 0" additive="sum"/>
-  <animate href="#ions" attributeName="opacity" values="0;1" begin="restore.begin" dur=".4s" fill="freeze"/>
+                    begin="restore.begin" dur=".5s" values="0 24;0 0;0 0" keyTimes="0;.8;1" additive="sum"/>
+  <animate href="#ions" attributeName="opacity" values="0;1" begin="restore.begin" dur=".4s"/>
 
   <defs>
-    <!-- A sharp color boundary lets the stroke recolor Hub in a single text layer. -->
-    <linearGradient id="hubInk" gradientUnits="userSpaceOnUse" x1="-120" x2="120">
-      <stop offset=".5" stop-color="var(--red)"/>
-      <stop offset=".5" stop-color="currentColor"/>
-    </linearGradient>
+    <clipPath id="hubReveal">
+      <rect y="-110" width="240" height="130">
+        <animate attributeName="width" values="0;240" begin="strike.begin" dur=".8s"
+                 calcMode="spline" keyTimes="0;1" keySplines=".45 .1 .35 1"/>
+      </rect>
+    </clipPath>
     <clipPath id="surface">
       <path d="M0-40H900V234H490q-16 5-32 0t-32 0 -32 0 -32 0 -32 0 -32 0 -32 0 -32 0 -32 0 -32 0H0Z"/>
     </clipPath>
@@ -174,14 +174,18 @@
         <g id="hub" opacity="0" transform="translate(310 69)">
           <g id="board">
             <g transform="translate(-119.4 43)">
-              <text fill="url(#hubInk)" textLength="236" lengthAdjust="spacingAndGlyphs">Hub</text>
-              <path id="scribble" fill="none" stroke="var(--line)" stroke-width="6" stroke-linecap="round"
-                    pathLength="100" stroke-dasharray="100 110" stroke-dashoffset="101"
-                    d="M2-31 C17-39 37-58 44-54 S34-20 45-23
-                       C61-28 89-61 96-56 S85-17 98-21
-                       C115-26 142-57 150-53 S139-19 151-23
-                       C168-29 190-58 198-54 S189-22 200-25
-                       Q215-29 239-48"/>
+              <text textLength="236" lengthAdjust="spacingAndGlyphs">Hub</text>
+              <g id="ink" visibility="hidden">
+                <text clip-path="url(#hubReveal)" fill="var(--red)"
+                      textLength="236" lengthAdjust="spacingAndGlyphs">Hub</text>
+                <path id="scribble" fill="none" stroke="var(--line)" stroke-width="6" stroke-linecap="round"
+                      pathLength="100" stroke-dasharray="100 110" stroke-dashoffset="101"
+                      d="M2-31 C17-39 37-58 44-54 S34-20 45-23
+                         C61-28 89-61 96-56 S85-17 98-21
+                         C115-26 142-57 150-53 S139-19 151-23
+                         C168-29 190-58 198-54 S189-22 200-25
+                         Q215-29 239-48"/>
+              </g>
             </g>
           </g>
         </g>
